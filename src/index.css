@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-surface font-body-md text-body-md text-on-surface antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed;
+  }
+  /* keep keyboard focus clearly visible everywhere */
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-secondary;
+  }
+  /* sections are reached through the fixed header */
+  section[id] {
+    scroll-margin-top: 6rem;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply max-w-7xl mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin;
+  }
+  .eyebrow {
+    @apply font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold;
+  }
+  .heading-section {
+    @apply font-serif font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-space-xs font-label-lg text-label-lg uppercase tracking-wider rounded font-bold transition-all disabled:opacity-60 disabled:cursor-not-allowed;
+  }
+  .field-label {
+    @apply font-label-md text-label-md uppercase tracking-wider text-primary font-semibold;
+  }
+  .field-input {
+    @apply px-4 rounded bg-surface border border-outline-variant/60 focus:border-secondary focus:outline-none focus:ring-2 focus:ring-secondary/30 font-body-md text-on-surface transition-colors placeholder:text-outline/70;
+  }
+  .field-input[aria-invalid='true'] {
+    @apply border-error focus:border-error focus:ring-error/20;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,81 @@
+import images from './images.js';
+
+// serviceId = value of the matching option in the booking form (see packages.js -> serviceOptions)
+export const services = [
+  {
+    id: 'maharani',
+    serviceId: 'royal-bridal',
+    title: 'The Maharani Bridal Mehndi',
+    badge: 'Signature Royal',
+    badgeStyle: 'dark',
+    duration: '6-8 Hours Session',
+    price: 'From $650',
+    description:
+      'Elbows-to-fingertips and mid-calf intricate storytelling patterns. Includes groom & bride portraiture, custom skyline motifs, wedding date, and deep stain aftercare suite.',
+    note: 'Includes Herbal Aftercare Kit',
+    cta: 'View Details',
+    image: images.svcMaharani,
+    alt: 'The Maharani bridal mehndi: intricate henna on hands and feet',
+  },
+  {
+    id: 'party',
+    serviceId: 'sangeet-party',
+    title: 'Party & Guest Mehndi',
+    badge: 'Celebration & Sangeet',
+    badgeStyle: 'light',
+    duration: 'Hourly or Per Person',
+    price: 'From $25 / hand',
+    description:
+      'Quick yet breathtaking contemporary strip, floral cuffs, and mandala motifs for bridesmaids, family members, and guest party lounges.',
+    note: 'Dedicated Artist Team Available',
+    cta: 'View Details',
+    image: images.svcParty,
+    alt: 'Bridesmaids and guests enjoying henna at a lively Sangeet celebration',
+  },
+  {
+    id: 'fusion',
+    serviceId: 'indo-arabic',
+    title: 'Indo-Arabic & Moroccan Fusion',
+    badge: 'Modern Fusion',
+    badgeStyle: 'gold',
+    duration: '2-3 Hours',
+    price: 'From $95',
+    description:
+      'Bold negative space, flowing leafy vines, dramatic shaded florals, and geometric architectural elements tailored for fashion-forward ceremonies.',
+    note: 'High Visual Contrast',
+    cta: 'View Details',
+    image: images.svcFusion,
+    alt: 'Indo-Arabic bridal henna with bold negative space and Moroccan tile lattices',
+  },
+  {
+    id: 'kids',
+    serviceId: 'kids-teens',
+    title: 'Delicate Kids & Teens Mehndi',
+    badge: 'Gentle Formula',
+    badgeStyle: 'light',
+    duration: '30-45 Mins',
+    price: 'From $40',
+    description:
+      'Gentle mini mandalas, playful peacocks, and floral wrist cuffs created with our 100% mild, hypoallergenic, pure lavender organic paste safe for sensitive young skin.',
+    note: 'Lavender Essential Oil Only',
+    cta: 'View Details',
+    image: images.svcKids,
+    alt: 'Delicate henna on a young girl\u2019s hand with flower buds and a mini peacock',
+  },
+  {
+    id: 'eid',
+    serviceId: 'festive',
+    title: 'Eid & Festive Celebration Packages',
+    badge: 'Festive Pop-Up',
+    badgeStyle: 'dark',
+    duration: 'Private & Group Sessions',
+    price: 'From $180',
+    description:
+      'Seasonal private studio appointments and luxury at-home henna lounges for Eid-ul-Fitr, Karwa Chauth, Diwali, and bespoke celebratory occasions. Enjoy express design menus and group atelier rates.',
+    note: 'Exclusive Festive Booking Window',
+    cta: 'Reserve Festive Slot',
+    image: images.svcEid,
+    alt: 'Eid celebration setting with brass lanterns, crescent moon and henna on palms',
+    wide: true,
+  },
+];
